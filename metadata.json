@@ -1,0 +1,6 @@
+{
+  "name": "AI Command Clock",
+  "description": "A smart interactive clock that accepts voice or text commands in Hindi, English, and Hindustani to set alarms, manage timers, and assist with time scheduling.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
